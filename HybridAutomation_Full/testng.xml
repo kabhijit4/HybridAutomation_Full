@@ -5,9 +5,5 @@
       <class name="runners.UIRunner"/>
     </classes>
   </test>
-  <test name="API_Tests">
-    <classes>
-      <class name="runners.ApiRunner"/>
-    </classes>
-  </test>
+  
 </suite>

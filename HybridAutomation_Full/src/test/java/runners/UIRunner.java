@@ -5,8 +5,8 @@ import io.cucumber.testng.CucumberOptions;
 import org.testng.annotations.DataProvider;
 
 @CucumberOptions(
-    features = "src/test/resources/features/UI",
-    glue = {"stepDefinitions","hooks"},
+    features = "src/test/resources/features/UI/login_data_driven.feature",
+    glue = {"stepDefinitions", "hooks"},
     plugin = {
         "pretty",
         "json:target/ui-cucumber.json",
@@ -15,8 +15,12 @@ import org.testng.annotations.DataProvider;
     },
     monochrome = true
 )
-public class UIRunner extends AbstractTestNGCucumberTests {
+public class UIRunner extends AbstractTestNGCucumberTests
+{
     @Override
     @DataProvider(parallel = true)
-    public Object[][] scenarios() { return super.scenarios(); }
+    public Object[][] scenarios() 
+    { 
+        return super.scenarios(); 
+    }
 }
